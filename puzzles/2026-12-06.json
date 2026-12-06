@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "puzzleNumber": 185,
+  "theme": "Sunday Special",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "How many feet between bases?",
+      "answer": "90",
+      "choices": [
+        "90",
+        "80",
+        "100",
+        "85"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Hit 762 home runs \u2014 the all-time record.",
+      "answer": "Barry Bonds",
+      "choices": [
+        "Barry Bonds",
+        "Hank Aaron",
+        "Babe Ruth",
+        "Alex Rodriguez"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stance",
+      "prompt": "Signature backward cap, sweet left-handed swing, played his prime in Seattle.",
+      "answer": "Ken Griffey Jr.",
+      "choices": [
+        "Ken Griffey Jr.",
+        "Barry Bonds",
+        "Larry Walker",
+        "Bobby Bonds"
+      ]
+    },
+    {
+      "tier": "HR",
+      "type": "silhouette",
+      "prompt": "Tall LHP. Signature pause at the top of the leg kick, hat tip on follow-through. Dodgers ace.",
+      "answer": "Clayton Kershaw",
+      "choices": [
+        "Clayton Kershaw",
+        "CC Sabathia",
+        "Andy Pettitte",
+        "Cole Hamels"
+      ]
+    }
+  ]
+}
