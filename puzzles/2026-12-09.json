@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "puzzleNumber": 188,
+  "theme": "90s Nostalgia",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Which team has won the most World Series titles?",
+      "answer": "Yankees",
+      "choices": [
+        "Yankees",
+        "Cardinals",
+        "Athletics",
+        "Red Sox"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Won AL MVP and AL Cy Young in the same season (2011).",
+      "answer": "Justin Verlander",
+      "choices": [
+        "Justin Verlander",
+        "CC Sabathia",
+        "Felix Hernandez",
+        "David Price"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".317 / 50 HR / 126 RBI / 5 SB",
+      "answer": "Albert Belle",
+      "openingHint": "1995 AL season",
+      "progressiveHints": [
+        "AL Central team",
+        "Outfielder",
+        "First player ever with 50 HR + 50 2B"
+      ],
+      "answerSeason": 1995
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 98.8,
+            "usage": 39
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 94.0,
+            "usage": 28
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 83.0,
+            "usage": 11
+          },
+          {
+            "emoji": "\ud83c\udf2a",
+            "name": "Sweeper",
+            "speed": 84.7,
+            "usage": 10
+          },
+          {
+            "emoji": "\ud83e\ude84",
+            "name": "Slider",
+            "speed": 86.6,
+            "usage": 6
+          },
+          {
+            "emoji": "\ud83d\udca8",
+            "name": "Changeup",
+            "speed": 87.3,
+            "usage": 5
+          }
+        ]
+      },
+      "answer": "Paul Skenes",
+      "openingHint": "RHP rookie, active 2024\u2013present",
+      "progressiveHints": [
+        "2024 NL Rookie of the Year",
+        "Pirates' top pick",
+        "All-Star starter as a rookie"
+      ],
+      "answerSeason": 2024
+    }
+  ]
+}
