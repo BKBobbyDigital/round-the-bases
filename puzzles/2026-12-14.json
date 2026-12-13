@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "puzzleNumber": 193,
+  "theme": "Welcome to the Week",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "How many feet between bases?",
+      "answer": "90",
+      "choices": [
+        "90",
+        "80",
+        "100",
+        "85"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Won Cy Young in both leagues. Pitched into his 40s.",
+      "answer": "Roger Clemens",
+      "choices": [
+        "Roger Clemens",
+        "Pedro Martinez",
+        "Randy Johnson",
+        "Greg Maddux"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".372 / 42 HR / 147 RBI / 5 SB",
+      "answer": "Todd Helton",
+      "openingHint": "2000 season",
+      "progressiveHints": [
+        "NL West team",
+        "First baseman",
+        "Played his whole career at altitude"
+      ],
+      "answerSeason": 2000
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\u2702\ufe0f",
+            "name": "Cutter",
+            "speed": 88.7,
+            "usage": 29
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 75.9,
+            "usage": 28
+          },
+          {
+            "emoji": "\u26a1",
+            "name": "Sinker",
+            "speed": 91.7,
+            "usage": 22
+          },
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 91.9,
+            "usage": 17
+          },
+          {
+            "emoji": "\ud83d\udca8",
+            "name": "Changeup",
+            "speed": 84.7,
+            "usage": 4
+          }
+        ]
+      },
+      "answer": "Adam Wainwright",
+      "openingHint": "RHP, 2005\u20132023",
+      "progressiveHints": [
+        "3-time Cy Young runner-up",
+        "Signature curveball",
+        "Spent his whole career with the Cardinals"
+      ],
+      "answerSeason": 2013
+    }
+  ]
+}
