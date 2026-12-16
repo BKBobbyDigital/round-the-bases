@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-17",
+  "puzzleNumber": 196,
+  "theme": "Leather Day",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "How many bases are there on a baseball diamond?",
+      "answer": "4",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "13 Gold Gloves at shortstop. Never won an MVP.",
+      "answer": "Ozzie Smith",
+      "choices": [
+        "Ozzie Smith",
+        "Omar Vizquel",
+        "Cal Ripken",
+        "Derek Jeter"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".330 / 42 HR / 99 RBI / 6 SB",
+      "answer": "Bryce Harper",
+      "openingHint": "2015 season",
+      "progressiveHints": [
+        "NL East team",
+        "Right fielder",
+        "NL MVP at age 22"
+      ],
+      "answerSeason": 2015
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83e\ude84",
+            "name": "Slider",
+            "speed": 85.9,
+            "usage": 44
+          },
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 89.9,
+            "usage": 35
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 72.0,
+            "usage": 16
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 83.4,
+            "usage": 4
+          }
+        ]
+      },
+      "answer": "Clayton Kershaw",
+      "openingHint": "LHP, active 2010s\u2013present, Dodgers",
+      "progressiveHints": [
+        "3-time Cy Young",
+        "2020 World Series champion",
+        "First name starts with C"
+      ],
+      "answerSeason": 2024
+    }
+  ]
+}
