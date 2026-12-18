@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-18",
+  "puzzleNumber": 197,
+  "theme": "Modern Era",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Which team plays at Wrigley Field?",
+      "answer": "Cubs",
+      "choices": [
+        "Cubs",
+        "White Sox",
+        "Brewers",
+        "Cardinals"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Won 8 batting titles. Hit .394 in the strike-shortened 1994 season.",
+      "answer": "Tony Gwynn",
+      "choices": [
+        "Tony Gwynn",
+        "Wade Boggs",
+        "Rod Carew",
+        "George Brett"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".315 / 29 HR / 100 RBI / 30 SB",
+      "answer": "Mike Trout",
+      "openingHint": "2016 AL season",
+      "progressiveHints": [
+        "AL West team",
+        "Center fielder",
+        "Won AL MVP \u2014 his second"
+      ],
+      "answerSeason": 2016
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 95.6,
+            "usage": 41
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 78.0,
+            "usage": 23
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 90.4,
+            "usage": 23
+          },
+          {
+            "emoji": "\u2702\ufe0f",
+            "name": "Cutter",
+            "speed": 91.5,
+            "usage": 6
+          },
+          {
+            "emoji": "\ud83e\ude84",
+            "name": "Slider",
+            "speed": 86.3,
+            "usage": 4
+          },
+          {
+            "emoji": "\u26a1",
+            "name": "Sinker",
+            "speed": 94.6,
+            "usage": 2
+          }
+        ]
+      },
+      "answer": "Yoshinobu Yamamoto",
+      "openingHint": "RHP, active 2024\u2013present in MLB",
+      "progressiveHints": [
+        "Japanese ace import",
+        "Joined the Dodgers",
+        "Won the World Series in his rookie season"
+      ],
+      "answerSeason": 2024
+    }
+  ]
+}
