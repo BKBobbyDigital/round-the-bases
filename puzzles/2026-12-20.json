@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "puzzleNumber": 199,
+  "theme": "Sunday Special",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Which team has won the most World Series titles?",
+      "answer": "Yankees",
+      "choices": [
+        "Yankees",
+        "Cardinals",
+        "Athletics",
+        "Red Sox"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Broke Babe Ruth's career home run record in 1974.",
+      "answer": "Hank Aaron",
+      "choices": [
+        "Hank Aaron",
+        "Willie Mays",
+        "Frank Robinson",
+        "Roger Maris"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stance",
+      "prompt": "Charlie Hustle. Switch hitter. Crouched stance. Sprinted to first base on a walk.",
+      "answer": "Pete Rose",
+      "choices": [
+        "Pete Rose",
+        "Joe Morgan",
+        "Johnny Bench",
+        "Tony Perez"
+      ]
+    },
+    {
+      "tier": "HR",
+      "type": "silhouette",
+      "prompt": "Tall RHP from Toronto; methodical and consistent. Two-time Cy Young (one in each league).",
+      "answer": "Roy Halladay",
+      "choices": [
+        "Roy Halladay",
+        "Roger Clemens",
+        "Pedro Martinez",
+        "David Cone"
+      ]
+    }
+  ]
+}
