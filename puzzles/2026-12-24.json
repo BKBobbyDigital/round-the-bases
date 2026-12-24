@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-24",
+  "puzzleNumber": 203,
+  "theme": "Leather Day",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Whose number is that \u2014 retired league-wide?",
+      "answer": "Jackie Robinson",
+      "choices": [
+        "Jackie Robinson",
+        "Babe Ruth",
+        "Lou Gehrig",
+        "Ted Williams"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Caught the final out of the 1986 World Series for the Mets.",
+      "answer": "Gary Carter",
+      "choices": [
+        "Gary Carter",
+        "Mike Scioscia",
+        "Tony Pena",
+        "Jody Davis"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".334 / 48 HR / 121 RBI / 7 SB",
+      "answer": "Adrian Beltre",
+      "openingHint": "2004 NL season",
+      "progressiveHints": [
+        "NL West team at the time",
+        "Third baseman",
+        "Finished 2nd in NL MVP voting"
+      ],
+      "answerSeason": 2004
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 78.7,
+            "usage": 38
+          },
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 94.8,
+            "usage": 30
+          },
+          {
+            "emoji": "\u26a1",
+            "name": "Sinker",
+            "speed": 93.9,
+            "usage": 19
+          },
+          {
+            "emoji": "\u2702\ufe0f",
+            "name": "Cutter",
+            "speed": 85.4,
+            "usage": 10
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 84.8,
+            "usage": 3
+          }
+        ]
+      },
+      "answer": "Charlie Morton",
+      "openingHint": "RHP, 2008\u2013present",
+      "progressiveHints": [
+        "Career resurgence in his 30s",
+        "Curveball mastery",
+        "Was with the Rays at the time"
+      ],
+      "answerSeason": 2019
+    }
+  ]
+}
