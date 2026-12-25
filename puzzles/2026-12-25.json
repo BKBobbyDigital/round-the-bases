@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-25",
+  "puzzleNumber": 204,
+  "theme": "Modern Era",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Who holds the all-time strikeout record?",
+      "answer": "Nolan Ryan",
+      "choices": [
+        "Nolan Ryan",
+        "Randy Johnson",
+        "Roger Clemens",
+        "Steve Carlton"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "13 Gold Gloves at shortstop. Never won an MVP.",
+      "answer": "Ozzie Smith",
+      "choices": [
+        "Ozzie Smith",
+        "Omar Vizquel",
+        "Cal Ripken",
+        "Derek Jeter"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".350 / 8 HR / 69 RBI / 56 SB",
+      "answer": "Ichiro Suzuki",
+      "openingHint": "2001 AL season",
+      "progressiveHints": [
+        "AL West team",
+        "Outfielder",
+        "Won AL ROY and AL MVP in the same year"
+      ],
+      "answerSeason": 2001
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 98.8,
+            "usage": 39
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 94.0,
+            "usage": 28
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 83.0,
+            "usage": 11
+          },
+          {
+            "emoji": "\ud83c\udf2a",
+            "name": "Sweeper",
+            "speed": 84.7,
+            "usage": 10
+          },
+          {
+            "emoji": "\ud83e\ude84",
+            "name": "Slider",
+            "speed": 86.6,
+            "usage": 6
+          },
+          {
+            "emoji": "\ud83d\udca8",
+            "name": "Changeup",
+            "speed": 87.3,
+            "usage": 5
+          }
+        ]
+      },
+      "answer": "Paul Skenes",
+      "openingHint": "RHP rookie, active 2024\u2013present",
+      "progressiveHints": [
+        "2024 NL Rookie of the Year",
+        "Pirates' top pick",
+        "All-Star starter as a rookie"
+      ],
+      "answerSeason": 2024
+    }
+  ]
+}
