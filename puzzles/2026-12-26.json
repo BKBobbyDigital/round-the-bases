@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "puzzleNumber": 205,
+  "theme": "Weekend Warm-Up",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "Which team did Ken Griffey Jr. debut with in 1989?",
+      "answer": "Mariners",
+      "choices": [
+        "Mariners",
+        "Reds",
+        "White Sox",
+        "Yankees"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Won the AL Triple Crown in 2012 \u2014 first since Yastrzemski in '67.",
+      "answer": "Miguel Cabrera",
+      "choices": [
+        "Miguel Cabrera",
+        "Mike Trout",
+        "Robinson Cano",
+        "Albert Pujols"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".359 / 43 HR / 124 RBI / 5 SB",
+      "answer": "Albert Pujols",
+      "openingHint": "2003 NL season",
+      "progressiveHints": [
+        "NL Central team at the time",
+        "First baseman",
+        "Finished 2nd in NL MVP voting"
+      ],
+      "answerSeason": 2003
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 94.0,
+            "usage": 41
+          },
+          {
+            "emoji": "\u2702\ufe0f",
+            "name": "Cutter",
+            "speed": 88.7,
+            "usage": 31
+          },
+          {
+            "emoji": "\u26a1",
+            "name": "Sinker",
+            "speed": 92.4,
+            "usage": 20
+          },
+          {
+            "emoji": "\ud83d\udca8",
+            "name": "Changeup",
+            "speed": 87.2,
+            "usage": 4
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 82.2,
+            "usage": 3
+          }
+        ]
+      },
+      "answer": "Lance Lynn",
+      "openingHint": "RHP, 2011\u20132024",
+      "progressiveHints": [
+        "Cutter-heavy starter",
+        "Was with the White Sox",
+        "Last name starts with L"
+      ],
+      "answerSeason": 2021
+    }
+  ]
+}
