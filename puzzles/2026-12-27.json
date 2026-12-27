@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-27",
+  "puzzleNumber": 206,
+  "theme": "Sunday Special",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "What position is known as 'the hot corner'?",
+      "answer": "Third base",
+      "choices": [
+        "Third base",
+        "Shortstop",
+        "Catcher",
+        "Second base"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "Posted a 1.74 ERA in 2000 \u2014 one of the lowest in modern history.",
+      "answer": "Pedro Martinez",
+      "choices": [
+        "Pedro Martinez",
+        "Greg Maddux",
+        "Roger Clemens",
+        "Randy Johnson"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "iconic_moment",
+      "prompt": "Broke Babe Ruth's career home run record on April 8, 1974.",
+      "answer": "Hank Aaron",
+      "choices": [
+        "Hank Aaron",
+        "Willie Mays",
+        "Frank Robinson",
+        "Roger Maris"
+      ]
+    },
+    {
+      "tier": "HR",
+      "type": "iconic_moment",
+      "prompt": "Threw 7 career no-hitters and pitched until age 46.",
+      "answer": "Nolan Ryan",
+      "choices": [
+        "Nolan Ryan",
+        "Randy Johnson",
+        "Roger Clemens",
+        "Sandy Koufax"
+      ]
+    }
+  ]
+}
