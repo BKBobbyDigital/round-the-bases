@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28",
+  "puzzleNumber": 207,
+  "theme": "Welcome to the Week",
+  "pitches": [
+    {
+      "tier": "1B",
+      "type": "trivia",
+      "prompt": "How many bases are there on a baseball diamond?",
+      "answer": "4",
+      "choices": [
+        "4",
+        "3",
+        "5",
+        "2"
+      ]
+    },
+    {
+      "tier": "2B",
+      "type": "career_arc",
+      "prompt": "All-time saves leader with 652. Wore #42, retired league-wide alongside his.",
+      "answer": "Mariano Rivera",
+      "choices": [
+        "Mariano Rivera",
+        "Trevor Hoffman",
+        "Lee Smith",
+        "Dennis Eckersley"
+      ]
+    },
+    {
+      "tier": "3B",
+      "type": "stat_line",
+      "prompt": ".372 / 42 HR / 147 RBI / 5 SB",
+      "answer": "Todd Helton",
+      "openingHint": "2000 season",
+      "progressiveHints": [
+        "NL West team",
+        "First baseman",
+        "Played his whole career at altitude"
+      ],
+      "answerSeason": 2000
+    },
+    {
+      "tier": "HR",
+      "type": "arsenal",
+      "prompt": {
+        "pitches": [
+          {
+            "emoji": "\ud83d\udd25",
+            "name": "4-Seam Fastball",
+            "speed": 95.6,
+            "usage": 41
+          },
+          {
+            "emoji": "\ud83c\udf00",
+            "name": "Curveball",
+            "speed": 78.0,
+            "usage": 23
+          },
+          {
+            "emoji": "\ud83c\udf74",
+            "name": "Split-Finger",
+            "speed": 90.4,
+            "usage": 23
+          },
+          {
+            "emoji": "\u2702\ufe0f",
+            "name": "Cutter",
+            "speed": 91.5,
+            "usage": 6
+          },
+          {
+            "emoji": "\ud83e\ude84",
+            "name": "Slider",
+            "speed": 86.3,
+            "usage": 4
+          },
+          {
+            "emoji": "\u26a1",
+            "name": "Sinker",
+            "speed": 94.6,
+            "usage": 2
+          }
+        ]
+      },
+      "answer": "Yoshinobu Yamamoto",
+      "openingHint": "RHP, active 2024\u2013present in MLB",
+      "progressiveHints": [
+        "Japanese ace import",
+        "Joined the Dodgers",
+        "Won the World Series in his rookie season"
+      ],
+      "answerSeason": 2024
+    }
+  ]
+}
